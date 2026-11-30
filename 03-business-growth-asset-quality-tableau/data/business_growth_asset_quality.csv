@@ -1,0 +1,289 @@
+Month,Branch,Segment,Actual_Portfolio_Cr,Target_Portfolio_Cr,NPA_Amount_Cr,Cross_Sell_Units,Cross_Sell_Target
+2025-04-01,Vadodara Main,MSME,8.11,7.84,0.109,14,20
+2025-04-01,Vadodara Main,Retail,5.62,5.39,0.083,13,20
+2025-04-01,Vadodara Main,Agriculture,2.4,2.45,0.03,34,20
+2025-04-01,Vadodara Main,Corporate,2.17,2.06,0.033,25,20
+2025-04-01,Alkapuri,MSME,7.92,7.84,0.124,34,20
+2025-04-01,Alkapuri,Retail,5.56,5.39,0.082,12,20
+2025-04-01,Alkapuri,Agriculture,2.62,2.45,0.048,22,20
+2025-04-01,Alkapuri,Corporate,2.02,2.06,0.036,23,20
+2025-04-01,Manjalpur,MSME,8.16,7.84,0.113,24,20
+2025-04-01,Manjalpur,Retail,5.39,5.39,0.065,25,20
+2025-04-01,Manjalpur,Agriculture,2.48,2.45,0.045,22,20
+2025-04-01,Manjalpur,Corporate,2.01,2.06,0.028,25,20
+2025-04-01,Sayajigunj,MSME,8.11,7.84,0.107,10,20
+2025-04-01,Sayajigunj,Retail,5.57,5.39,0.1,9,20
+2025-04-01,Sayajigunj,Agriculture,2.57,2.45,0.036,27,20
+2025-04-01,Sayajigunj,Corporate,2.11,2.06,0.04,22,20
+2025-05-01,Vadodara Main,MSME,8.13,8.08,0.112,9,20
+2025-05-01,Vadodara Main,Retail,5.48,5.55,0.081,30,20
+2025-05-01,Vadodara Main,Agriculture,2.58,2.52,0.039,13,20
+2025-05-01,Vadodara Main,Corporate,2.07,2.12,0.029,9,20
+2025-05-01,Alkapuri,MSME,7.89,8.08,0.129,31,20
+2025-05-01,Alkapuri,Retail,5.69,5.55,0.084,28,20
+2025-05-01,Alkapuri,Agriculture,2.66,2.52,0.048,25,20
+2025-05-01,Alkapuri,Corporate,2.2,2.12,0.032,24,20
+2025-05-01,Manjalpur,MSME,8.06,8.08,0.092,11,20
+2025-05-01,Manjalpur,Retail,5.68,5.55,0.077,13,20
+2025-05-01,Manjalpur,Agriculture,2.53,2.52,0.045,12,20
+2025-05-01,Manjalpur,Corporate,2.26,2.12,0.031,16,20
+2025-05-01,Sayajigunj,MSME,8.3,8.08,0.123,17,20
+2025-05-01,Sayajigunj,Retail,5.51,5.55,0.061,11,20
+2025-05-01,Sayajigunj,Agriculture,2.58,2.52,0.034,9,20
+2025-05-01,Sayajigunj,Corporate,2.09,2.12,0.025,21,20
+2025-06-01,Vadodara Main,MSME,8.81,8.32,0.148,8,21
+2025-06-01,Vadodara Main,Retail,5.96,5.72,0.08,26,21
+2025-06-01,Vadodara Main,Agriculture,2.54,2.6,0.043,8,21
+2025-06-01,Vadodara Main,Corporate,2.28,2.18,0.027,11,21
+2025-06-01,Alkapuri,MSME,8.84,8.32,0.105,9,21
+2025-06-01,Alkapuri,Retail,5.58,5.72,0.07,32,21
+2025-06-01,Alkapuri,Agriculture,2.69,2.6,0.031,30,21
+2025-06-01,Alkapuri,Corporate,2.19,2.18,0.032,14,21
+2025-06-01,Manjalpur,MSME,8.76,8.32,0.158,26,21
+2025-06-01,Manjalpur,Retail,6.05,5.72,0.067,35,21
+2025-06-01,Manjalpur,Agriculture,2.66,2.6,0.03,14,21
+2025-06-01,Manjalpur,Corporate,2.22,2.18,0.042,15,21
+2025-06-01,Sayajigunj,MSME,8.3,8.32,0.143,11,21
+2025-06-01,Sayajigunj,Retail,6.12,5.72,0.109,19,21
+2025-06-01,Sayajigunj,Agriculture,2.59,2.6,0.04,16,21
+2025-06-01,Sayajigunj,Corporate,2.12,2.18,0.03,27,21
+2025-07-01,Vadodara Main,MSME,8.4,8.56,0.094,29,21
+2025-07-01,Vadodara Main,Retail,6.2,5.88,0.068,8,21
+2025-07-01,Vadodara Main,Agriculture,2.85,2.67,0.034,24,21
+2025-07-01,Vadodara Main,Corporate,2.22,2.25,0.032,34,21
+2025-07-01,Alkapuri,MSME,8.55,8.56,0.123,31,21
+2025-07-01,Alkapuri,Retail,6.29,5.88,0.11,28,21
+2025-07-01,Alkapuri,Agriculture,2.68,2.67,0.032,25,21
+2025-07-01,Alkapuri,Corporate,2.34,2.25,0.044,14,21
+2025-07-01,Manjalpur,MSME,8.58,8.56,0.106,22,21
+2025-07-01,Manjalpur,Retail,6.25,5.88,0.105,32,21
+2025-07-01,Manjalpur,Agriculture,2.63,2.67,0.03,10,21
+2025-07-01,Manjalpur,Corporate,2.35,2.25,0.027,30,21
+2025-07-01,Sayajigunj,MSME,8.77,8.56,0.102,28,21
+2025-07-01,Sayajigunj,Retail,5.99,5.88,0.101,25,21
+2025-07-01,Sayajigunj,Agriculture,2.64,2.67,0.047,16,21
+2025-07-01,Sayajigunj,Corporate,2.23,2.25,0.027,12,21
+2025-08-01,Vadodara Main,MSME,9.37,8.8,0.171,35,22
+2025-08-01,Vadodara Main,Retail,6.36,6.05,0.12,31,22
+2025-08-01,Vadodara Main,Agriculture,2.75,2.75,0.037,23,22
+2025-08-01,Vadodara Main,Corporate,2.46,2.31,0.042,25,22
+2025-08-01,Alkapuri,MSME,8.67,8.8,0.143,19,22
+2025-08-01,Alkapuri,Retail,5.98,6.05,0.087,21,22
+2025-08-01,Alkapuri,Agriculture,2.89,2.75,0.049,30,22
+2025-08-01,Alkapuri,Corporate,2.4,2.31,0.029,37,22
+2025-08-01,Manjalpur,MSME,8.61,8.8,0.121,22,22
+2025-08-01,Manjalpur,Retail,5.98,6.05,0.111,22,22
+2025-08-01,Manjalpur,Agriculture,2.93,2.75,0.055,37,22
+2025-08-01,Manjalpur,Corporate,2.41,2.31,0.04,33,22
+2025-08-01,Sayajigunj,MSME,8.88,8.8,0.165,10,22
+2025-08-01,Sayajigunj,Retail,6.34,6.05,0.075,33,22
+2025-08-01,Sayajigunj,Agriculture,2.84,2.75,0.042,37,22
+2025-08-01,Sayajigunj,Corporate,2.42,2.31,0.039,10,22
+2025-09-01,Vadodara Main,MSME,9.18,9.04,0.14,16,23
+2025-09-01,Vadodara Main,Retail,6.59,6.21,0.105,28,23
+2025-09-01,Vadodara Main,Agriculture,3.0,2.82,0.053,24,23
+2025-09-01,Vadodara Main,Corporate,2.46,2.37,0.045,19,23
+2025-09-01,Alkapuri,MSME,8.9,9.04,0.14,12,23
+2025-09-01,Alkapuri,Retail,6.37,6.21,0.082,9,23
+2025-09-01,Alkapuri,Agriculture,2.79,2.82,0.036,19,23
+2025-09-01,Alkapuri,Corporate,2.44,2.37,0.045,26,23
+2025-09-01,Manjalpur,MSME,9.4,9.04,0.131,39,23
+2025-09-01,Manjalpur,Retail,6.48,6.21,0.081,39,23
+2025-09-01,Manjalpur,Agriculture,2.97,2.82,0.037,12,23
+2025-09-01,Manjalpur,Corporate,2.43,2.37,0.035,36,23
+2025-09-01,Sayajigunj,MSME,9.39,9.04,0.105,38,23
+2025-09-01,Sayajigunj,Retail,6.22,6.21,0.071,13,23
+2025-09-01,Sayajigunj,Agriculture,2.84,2.82,0.033,18,23
+2025-09-01,Sayajigunj,Corporate,2.32,2.37,0.028,35,23
+2025-10-01,Vadodara Main,MSME,9.51,9.28,0.122,37,23
+2025-10-01,Vadodara Main,Retail,6.19,6.38,0.092,36,23
+2025-10-01,Vadodara Main,Agriculture,2.9,2.9,0.053,33,23
+2025-10-01,Vadodara Main,Corporate,2.5,2.44,0.039,39,23
+2025-10-01,Alkapuri,MSME,9.7,9.28,0.149,35,23
+2025-10-01,Alkapuri,Retail,6.37,6.38,0.074,28,23
+2025-10-01,Alkapuri,Agriculture,2.87,2.9,0.035,14,23
+2025-10-01,Alkapuri,Corporate,2.51,2.44,0.032,24,23
+2025-10-01,Manjalpur,MSME,9.71,9.28,0.133,29,23
+2025-10-01,Manjalpur,Retail,6.51,6.38,0.102,26,23
+2025-10-01,Manjalpur,Agriculture,3.07,2.9,0.035,26,23
+2025-10-01,Manjalpur,Corporate,2.49,2.44,0.032,35,23
+2025-10-01,Sayajigunj,MSME,9.7,9.28,0.178,37,23
+2025-10-01,Sayajigunj,Retail,6.63,6.38,0.087,28,23
+2025-10-01,Sayajigunj,Agriculture,2.94,2.9,0.044,10,23
+2025-10-01,Sayajigunj,Corporate,2.59,2.44,0.04,22,23
+2025-11-01,Vadodara Main,MSME,9.97,9.52,0.174,12,24
+2025-11-01,Vadodara Main,Retail,6.63,6.54,0.118,12,24
+2025-11-01,Vadodara Main,Agriculture,3.18,2.97,0.055,35,24
+2025-11-01,Vadodara Main,Corporate,2.58,2.5,0.044,27,24
+2025-11-01,Alkapuri,MSME,9.27,9.52,0.157,9,24
+2025-11-01,Alkapuri,Retail,6.38,6.54,0.091,27,24
+2025-11-01,Alkapuri,Agriculture,3.0,2.97,0.047,16,24
+2025-11-01,Alkapuri,Corporate,2.51,2.5,0.04,27,24
+2025-11-01,Manjalpur,MSME,9.87,9.52,0.126,40,24
+2025-11-01,Manjalpur,Retail,6.48,6.54,0.086,40,24
+2025-11-01,Manjalpur,Agriculture,2.89,2.97,0.041,12,24
+2025-11-01,Manjalpur,Corporate,2.67,2.5,0.045,21,24
+2025-11-01,Sayajigunj,MSME,9.82,9.52,0.171,29,24
+2025-11-01,Sayajigunj,Retail,6.94,6.54,0.105,24,24
+2025-11-01,Sayajigunj,Agriculture,3.07,2.97,0.05,23,24
+2025-11-01,Sayajigunj,Corporate,2.45,2.5,0.031,13,24
+2025-12-01,Vadodara Main,MSME,9.51,9.76,0.106,37,24
+2025-12-01,Vadodara Main,Retail,6.67,6.71,0.109,28,24
+2025-12-01,Vadodara Main,Agriculture,3.13,3.05,0.038,42,24
+2025-12-01,Vadodara Main,Corporate,2.73,2.56,0.041,18,24
+2025-12-01,Alkapuri,MSME,10.23,9.76,0.192,28,24
+2025-12-01,Alkapuri,Retail,6.72,6.71,0.124,26,24
+2025-12-01,Alkapuri,Agriculture,2.98,3.05,0.054,36,24
+2025-12-01,Alkapuri,Corporate,2.51,2.56,0.045,36,24
+2025-12-01,Manjalpur,MSME,10.05,9.76,0.142,17,24
+2025-12-01,Manjalpur,Retail,6.88,6.71,0.108,33,24
+2025-12-01,Manjalpur,Agriculture,3.23,3.05,0.038,28,24
+2025-12-01,Manjalpur,Corporate,2.58,2.56,0.042,27,24
+2025-12-01,Sayajigunj,MSME,9.89,9.76,0.122,37,24
+2025-12-01,Sayajigunj,Retail,7.04,6.71,0.084,12,24
+2025-12-01,Sayajigunj,Agriculture,3.02,3.05,0.038,34,24
+2025-12-01,Sayajigunj,Corporate,2.68,2.56,0.047,16,24
+2026-01-01,Vadodara Main,MSME,10.57,10.0,0.173,12,25
+2026-01-01,Vadodara Main,Retail,6.88,6.87,0.09,21,25
+2026-01-01,Vadodara Main,Agriculture,3.33,3.12,0.051,26,25
+2026-01-01,Vadodara Main,Corporate,2.69,2.62,0.047,30,25
+2026-01-01,Alkapuri,MSME,9.82,10.0,0.132,33,25
+2026-01-01,Alkapuri,Retail,7.0,6.87,0.08,21,25
+2026-01-01,Alkapuri,Agriculture,3.08,3.12,0.043,36,25
+2026-01-01,Alkapuri,Corporate,2.78,2.62,0.044,33,25
+2026-01-01,Manjalpur,MSME,10.63,10.0,0.182,11,25
+2026-01-01,Manjalpur,Retail,6.79,6.87,0.093,22,25
+2026-01-01,Manjalpur,Agriculture,3.23,3.12,0.051,20,25
+2026-01-01,Manjalpur,Corporate,2.65,2.62,0.035,35,25
+2026-01-01,Sayajigunj,MSME,10.43,10.0,0.183,29,25
+2026-01-01,Sayajigunj,Retail,6.79,6.87,0.079,24,25
+2026-01-01,Sayajigunj,Agriculture,3.19,3.12,0.057,31,25
+2026-01-01,Sayajigunj,Corporate,2.62,2.62,0.041,31,25
+2026-02-01,Vadodara Main,MSME,10.0,10.24,0.181,39,26
+2026-02-01,Vadodara Main,Retail,7.18,7.04,0.098,16,26
+2026-02-01,Vadodara Main,Agriculture,3.37,3.2,0.06,37,26
+2026-02-01,Vadodara Main,Corporate,2.7,2.69,0.05,43,26
+2026-02-01,Alkapuri,MSME,9.98,10.24,0.16,16,26
+2026-02-01,Alkapuri,Retail,7.17,7.04,0.084,19,26
+2026-02-01,Alkapuri,Agriculture,3.21,3.2,0.04,41,26
+2026-02-01,Alkapuri,Corporate,2.67,2.69,0.04,44,26
+2026-02-01,Manjalpur,MSME,10.74,10.24,0.183,35,26
+2026-02-01,Manjalpur,Retail,7.42,7.04,0.096,44,26
+2026-02-01,Manjalpur,Agriculture,3.18,3.2,0.056,22,26
+2026-02-01,Manjalpur,Corporate,2.62,2.69,0.041,23,26
+2026-02-01,Sayajigunj,MSME,10.75,10.24,0.153,19,26
+2026-02-01,Sayajigunj,Retail,7.42,7.04,0.089,18,26
+2026-02-01,Sayajigunj,Agriculture,3.24,3.2,0.058,32,26
+2026-02-01,Sayajigunj,Corporate,2.63,2.69,0.037,35,26
+2026-03-01,Vadodara Main,MSME,10.64,10.48,0.166,38,26
+2026-03-01,Vadodara Main,Retail,7.46,7.2,0.103,20,26
+2026-03-01,Vadodara Main,Agriculture,3.21,3.27,0.045,22,26
+2026-03-01,Vadodara Main,Corporate,2.78,2.75,0.053,12,26
+2026-03-01,Alkapuri,MSME,11.19,10.48,0.201,29,26
+2026-03-01,Alkapuri,Retail,7.19,7.2,0.109,22,26
+2026-03-01,Alkapuri,Agriculture,3.38,3.27,0.05,34,26
+2026-03-01,Alkapuri,Corporate,2.72,2.75,0.036,30,26
+2026-03-01,Manjalpur,MSME,10.5,10.48,0.193,37,26
+2026-03-01,Manjalpur,Retail,7.07,7.2,0.087,30,26
+2026-03-01,Manjalpur,Agriculture,3.38,3.27,0.052,26,26
+2026-03-01,Manjalpur,Corporate,2.76,2.75,0.035,20,26
+2026-03-01,Sayajigunj,MSME,10.76,10.48,0.163,25,26
+2026-03-01,Sayajigunj,Retail,7.65,7.2,0.13,33,26
+2026-03-01,Sayajigunj,Agriculture,3.3,3.27,0.052,12,26
+2026-03-01,Sayajigunj,Corporate,2.67,2.75,0.038,44,26
+2026-04-01,Vadodara Main,MSME,11.02,10.72,0.132,20,27
+2026-04-01,Vadodara Main,Retail,7.7,7.37,0.134,30,27
+2026-04-01,Vadodara Main,Agriculture,3.55,3.35,0.057,23,27
+2026-04-01,Vadodara Main,Corporate,2.93,2.81,0.039,28,27
+2026-04-01,Alkapuri,MSME,10.73,10.72,0.135,19,27
+2026-04-01,Alkapuri,Retail,7.71,7.37,0.127,30,27
+2026-04-01,Alkapuri,Agriculture,3.31,3.35,0.056,10,27
+2026-04-01,Alkapuri,Corporate,2.79,2.81,0.046,16,27
+2026-04-01,Manjalpur,MSME,11.48,10.72,0.168,27,27
+2026-04-01,Manjalpur,Retail,7.25,7.37,0.137,20,27
+2026-04-01,Manjalpur,Agriculture,3.32,3.35,0.062,15,27
+2026-04-01,Manjalpur,Corporate,2.97,2.81,0.052,23,27
+2026-04-01,Sayajigunj,MSME,10.43,10.72,0.152,16,27
+2026-04-01,Sayajigunj,Retail,7.37,7.37,0.083,21,27
+2026-04-01,Sayajigunj,Agriculture,3.43,3.35,0.063,39,27
+2026-04-01,Sayajigunj,Corporate,2.91,2.81,0.035,12,27
+2026-05-01,Vadodara Main,MSME,11.67,10.96,0.199,23,27
+2026-05-01,Vadodara Main,Retail,7.68,7.53,0.134,25,27
+2026-05-01,Vadodara Main,Agriculture,3.65,3.42,0.048,11,27
+2026-05-01,Vadodara Main,Corporate,2.85,2.88,0.046,16,27
+2026-05-01,Alkapuri,MSME,11.66,10.96,0.147,44,27
+2026-05-01,Alkapuri,Retail,7.48,7.53,0.101,36,27
+2026-05-01,Alkapuri,Agriculture,3.4,3.42,0.043,40,27
+2026-05-01,Alkapuri,Corporate,3.08,2.88,0.05,20,27
+2026-05-01,Manjalpur,MSME,11.0,10.96,0.157,12,27
+2026-05-01,Manjalpur,Retail,7.92,7.53,0.115,39,27
+2026-05-01,Manjalpur,Agriculture,3.38,3.42,0.063,44,27
+2026-05-01,Manjalpur,Corporate,2.88,2.88,0.049,15,27
+2026-05-01,Sayajigunj,MSME,11.17,10.96,0.135,34,27
+2026-05-01,Sayajigunj,Retail,7.87,7.53,0.101,26,27
+2026-05-01,Sayajigunj,Agriculture,3.4,3.42,0.045,11,27
+2026-05-01,Sayajigunj,Corporate,2.84,2.88,0.039,32,27
+2026-06-01,Vadodara Main,MSME,11.94,11.2,0.214,29,28
+2026-06-01,Vadodara Main,Retail,8.16,7.7,0.1,34,28
+2026-06-01,Vadodara Main,Agriculture,3.51,3.5,0.061,15,28
+2026-06-01,Vadodara Main,Corporate,3.06,2.94,0.044,19,28
+2026-06-01,Alkapuri,MSME,11.15,11.2,0.206,21,28
+2026-06-01,Alkapuri,Retail,7.98,7.7,0.09,31,28
+2026-06-01,Alkapuri,Agriculture,3.74,3.5,0.054,12,28
+2026-06-01,Alkapuri,Corporate,3.11,2.94,0.046,47,28
+2026-06-01,Manjalpur,MSME,11.52,11.2,0.2,31,28
+2026-06-01,Manjalpur,Retail,7.81,7.7,0.145,27,28
+2026-06-01,Manjalpur,Agriculture,3.56,3.5,0.061,34,28
+2026-06-01,Manjalpur,Corporate,2.87,2.94,0.051,42,28
+2026-06-01,Sayajigunj,MSME,11.34,11.2,0.135,39,28
+2026-06-01,Sayajigunj,Retail,7.79,7.7,0.14,47,28
+2026-06-01,Sayajigunj,Agriculture,3.69,3.5,0.057,31,28
+2026-06-01,Sayajigunj,Corporate,3.1,2.94,0.042,39,28
+2026-07-01,Vadodara Main,MSME,11.43,11.44,0.169,29,29
+2026-07-01,Vadodara Main,Retail,8.14,7.86,0.13,30,29
+2026-07-01,Vadodara Main,Agriculture,3.51,3.57,0.047,39,29
+2026-07-01,Vadodara Main,Corporate,3.21,3.0,0.04,46,29
+2026-07-01,Alkapuri,MSME,11.28,11.44,0.154,13,29
+2026-07-01,Alkapuri,Retail,8.28,7.86,0.092,24,29
+2026-07-01,Alkapuri,Agriculture,3.58,3.57,0.041,48,29
+2026-07-01,Alkapuri,Corporate,3.05,3.0,0.051,37,29
+2026-07-01,Manjalpur,MSME,11.7,11.44,0.14,35,29
+2026-07-01,Manjalpur,Retail,7.85,7.86,0.098,40,29
+2026-07-01,Manjalpur,Agriculture,3.49,3.57,0.04,48,29
+2026-07-01,Manjalpur,Corporate,2.95,3.0,0.043,21,29
+2026-07-01,Sayajigunj,MSME,11.59,11.44,0.13,16,29
+2026-07-01,Sayajigunj,Retail,8.07,7.86,0.096,45,29
+2026-07-01,Sayajigunj,Agriculture,3.79,3.57,0.055,35,29
+2026-07-01,Sayajigunj,Corporate,3.21,3.0,0.042,18,29
+2026-08-01,Vadodara Main,MSME,12.4,11.68,0.214,50,29
+2026-08-01,Vadodara Main,Retail,8.29,8.03,0.153,46,29
+2026-08-01,Vadodara Main,Agriculture,3.88,3.65,0.044,19,29
+2026-08-01,Vadodara Main,Corporate,3.06,3.07,0.057,46,29
+2026-08-01,Alkapuri,MSME,11.88,11.68,0.162,47,29
+2026-08-01,Alkapuri,Retail,8.01,8.03,0.114,11,29
+2026-08-01,Alkapuri,Agriculture,3.76,3.65,0.066,14,29
+2026-08-01,Alkapuri,Corporate,3.0,3.07,0.037,29,29
+2026-08-01,Manjalpur,MSME,11.93,11.68,0.156,40,29
+2026-08-01,Manjalpur,Retail,7.88,8.03,0.142,46,29
+2026-08-01,Manjalpur,Agriculture,3.9,3.65,0.072,38,29
+2026-08-01,Manjalpur,Corporate,3.05,3.07,0.042,23,29
+2026-08-01,Sayajigunj,MSME,11.33,11.68,0.198,38,29
+2026-08-01,Sayajigunj,Retail,8.34,8.03,0.13,25,29
+2026-08-01,Sayajigunj,Agriculture,3.9,3.65,0.06,35,29
+2026-08-01,Sayajigunj,Corporate,2.98,3.07,0.046,16,29
+2026-09-01,Vadodara Main,MSME,12.46,11.92,0.158,38,30
+2026-09-01,Vadodara Main,Retail,8.18,8.19,0.125,36,30
+2026-09-01,Vadodara Main,Agriculture,3.95,3.72,0.047,16,30
+2026-09-01,Vadodara Main,Corporate,3.34,3.13,0.06,28,30
+2026-09-01,Alkapuri,MSME,12.58,11.92,0.144,16,30
+2026-09-01,Alkapuri,Retail,8.4,8.19,0.139,38,30
+2026-09-01,Alkapuri,Agriculture,3.64,3.72,0.059,38,30
+2026-09-01,Alkapuri,Corporate,3.15,3.13,0.054,15,30
+2026-09-01,Manjalpur,MSME,11.57,11.92,0.21,24,30
+2026-09-01,Manjalpur,Retail,8.6,8.19,0.128,15,30
+2026-09-01,Manjalpur,Agriculture,3.83,3.72,0.053,28,30
+2026-09-01,Manjalpur,Corporate,3.26,3.13,0.041,30,30
+2026-09-01,Sayajigunj,MSME,12.17,11.92,0.159,51,30
+2026-09-01,Sayajigunj,Retail,8.1,8.19,0.101,44,30
+2026-09-01,Sayajigunj,Agriculture,3.78,3.72,0.071,51,30
+2026-09-01,Sayajigunj,Corporate,3.26,3.13,0.053,36,30

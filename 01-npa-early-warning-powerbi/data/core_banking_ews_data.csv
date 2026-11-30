@@ -1,0 +1,251 @@
+Account_ID,Borrower_Name,Branch,Segment,Facility_Type,Sanctioned_Limit_Lakhs,Outstanding_Balance_Lakhs,DPD,SMA_Category,Overdue_Interest_Lakhs,Min_CADU_Amount_Lakhs,Renewal_Due_Date,Renewal_Status,Stock_Statement_Status,Stock_Statement_Pending_Days,Report_Date
+LN20240001,Borrower_001 Pvt Ltd,Vadodara Main,MSME,Cash Credit,30.96,22.72,0,Regular,0.0,0.0,2026-11-21,Pending,Pending,15,2026-11-30
+LN20240002,Enterprise_002,Vadodara Main,Corporate,Cash Credit,24.85,17.93,0,Regular,0.0,0.0,2026-12-22,Up to Date,Submitted,0,2026-11-30
+LN20240003,Borrower_003 Pvt Ltd,Vadodara Main,Retail,Overdraft,21.07,18.86,0,Regular,0.0,0.0,2026-12-04,Up to Date,Pending,35,2026-11-30
+LN20240004,Enterprise_004,Makarpura,Retail,Cash Credit,67.05,53.32,0,Regular,0.0,0.0,2027-03-16,Up to Date,Pending,15,2026-11-30
+LN20240005,Borrower_005 Pvt Ltd,Sayajigunj,MSME,Cash Credit,89.98,81.25,0,Regular,0.0,0.0,2026-11-03,Pending,Pending,95,2026-11-30
+LN20240006,Enterprise_006,Makarpura,MSME,Term Loan,67.69,48.62,0,Regular,0.0,0.0,2027-01-23,Up to Date,Not Applicable,0,2026-11-30
+LN20240007,Borrower_007 Pvt Ltd,Sayajigunj,MSME,Working Capital,19.0,14.98,0,Regular,0.0,0.0,2026-12-14,Up to Date,Pending,35,2026-11-30
+LN20240008,Enterprise_008,Makarpura,Agriculture,Term Loan,278.08,236.66,0,Regular,0.0,0.0,2027-03-31,Up to Date,Not Applicable,0,2026-11-30
+LN20240009,Borrower_009 Pvt Ltd,Makarpura,Retail,Term Loan,7.8,7.19,0,Regular,0.0,0.0,2027-05-05,Up to Date,Not Applicable,0,2026-11-30
+LN20240010,Enterprise_010,Manjalpur,Retail,Cash Credit,14.61,11.53,0,Regular,0.0,0.0,2027-01-12,Up to Date,Submitted,0,2026-11-30
+LN20240011,Borrower_011 Pvt Ltd,Makarpura,MSME,Term Loan,40.59,35.53,0,Regular,0.0,0.0,2027-03-10,Up to Date,Not Applicable,0,2026-11-30
+LN20240012,Enterprise_012,Alkapuri,Corporate,Working Capital,37.91,35.94,17,SMA-0,0.18,0.18,2027-03-11,Up to Date,Pending,95,2026-11-30
+LN20240013,Borrower_013 Pvt Ltd,Manjalpur,Agriculture,Cash Credit,53.2,46.41,0,Regular,0.0,0.0,2027-03-28,Up to Date,Submitted,0,2026-11-30
+LN20240014,Enterprise_014,Makarpura,MSME,Term Loan,134.59,102.99,0,Regular,0.0,0.0,2027-05-05,Up to Date,Not Applicable,0,2026-11-30
+LN20240015,Borrower_015 Pvt Ltd,Vadodara Main,MSME,Overdraft,31.74,22.43,0,Regular,0.0,0.0,2027-05-28,Up to Date,Submitted,0,2026-11-30
+LN20240016,Enterprise_016,Alkapuri,MSME,Term Loan,38.7,36.52,0,Regular,0.0,0.0,2027-04-16,Up to Date,Not Applicable,0,2026-11-30
+LN20240017,Borrower_017 Pvt Ltd,Alkapuri,MSME,Term Loan,21.19,14.96,0,Regular,0.0,0.0,2026-12-23,Up to Date,Not Applicable,0,2026-11-30
+LN20240018,Enterprise_018,Alkapuri,Retail,Term Loan,57.93,54.74,0,Regular,0.0,0.0,2027-04-08,Up to Date,Not Applicable,0,2026-11-30
+LN20240019,Borrower_019 Pvt Ltd,Manjalpur,MSME,Cash Credit,26.79,22.72,43,SMA-1,0.28,0.73,2026-12-03,Up to Date,Submitted,0,2026-11-30
+LN20240020,Enterprise_020,Makarpura,MSME,Cash Credit,26.79,25.8,0,Regular,0.0,0.0,2027-01-31,Up to Date,Submitted,0,2026-11-30
+LN20240021,Borrower_021 Pvt Ltd,Makarpura,Retail,Overdraft,55.77,51.51,0,Regular,0.0,0.0,2027-03-25,Up to Date,Submitted,0,2026-11-30
+LN20240022,Enterprise_022,Vadodara Main,MSME,Overdraft,84.68,82.94,0,Regular,0.0,0.0,2027-02-11,Up to Date,Pending,65,2026-11-30
+LN20240023,Borrower_023 Pvt Ltd,Vadodara Main,MSME,Overdraft,5.38,4.29,4,SMA-0,0.0,0.0,2027-03-13,Up to Date,Submitted,0,2026-11-30
+LN20240024,Enterprise_024,Alkapuri,MSME,Working Capital,47.75,43.68,0,Regular,0.0,0.0,2027-05-12,Up to Date,Submitted,0,2026-11-30
+LN20240025,Borrower_025 Pvt Ltd,Vadodara Main,Retail,Term Loan,27.93,22.69,26,SMA-0,0.17,0.17,2027-03-14,Up to Date,Not Applicable,0,2026-11-30
+LN20240026,Enterprise_026,Manjalpur,Agriculture,Term Loan,78.62,65.6,0,Regular,0.0,0.0,2027-04-09,Up to Date,Not Applicable,0,2026-11-30
+LN20240027,Borrower_027 Pvt Ltd,Makarpura,MSME,Overdraft,28.4,24.87,25,SMA-0,0.18,0.18,2026-11-21,Pending,Pending,95,2026-11-30
+LN20240028,Enterprise_028,Alkapuri,Retail,Term Loan,106.18,100.3,0,Regular,0.0,0.0,2027-03-07,Up to Date,Not Applicable,0,2026-11-30
+LN20240029,Borrower_029 Pvt Ltd,Vadodara Main,Retail,Term Loan,19.78,19.3,60,SMA-1,0.33,0.72,2027-03-27,Up to Date,Not Applicable,0,2026-11-30
+LN20240030,Enterprise_030,Manjalpur,MSME,Overdraft,5.27,4.82,0,Regular,0.0,0.0,2027-05-23,Up to Date,Submitted,0,2026-11-30
+LN20240031,Borrower_031 Pvt Ltd,Manjalpur,Retail,Overdraft,85.88,70.16,11,SMA-0,0.22,0.22,2027-05-02,Up to Date,Submitted,0,2026-11-30
+LN20240032,Enterprise_032,Vadodara Main,MSME,Cash Credit,17.16,14.04,0,Regular,0.0,0.0,2027-03-24,Up to Date,Submitted,0,2026-11-30
+LN20240033,Borrower_033 Pvt Ltd,Makarpura,MSME,Cash Credit,9.17,8.31,0,Regular,0.0,0.0,2026-10-26,Pending,Pending,35,2026-11-30
+LN20240034,Enterprise_034,Vadodara Main,Corporate,Cash Credit,35.62,27.32,0,Regular,0.0,0.0,2027-03-02,Up to Date,Submitted,0,2026-11-30
+LN20240035,Borrower_035 Pvt Ltd,Alkapuri,Corporate,Term Loan,28.67,20.96,0,Regular,0.0,0.0,2027-05-04,Up to Date,Not Applicable,0,2026-11-30
+LN20240036,Enterprise_036,Vadodara Main,Agriculture,Cash Credit,70.72,56.53,0,Regular,0.0,0.0,2027-01-01,Up to Date,Pending,65,2026-11-30
+LN20240037,Borrower_037 Pvt Ltd,Manjalpur,MSME,Term Loan,75.01,58.54,0,Regular,0.0,0.0,2026-12-31,Up to Date,Not Applicable,0,2026-11-30
+LN20240038,Enterprise_038,Vadodara Main,MSME,Term Loan,38.11,29.84,0,Regular,0.0,0.0,2027-04-18,Up to Date,Not Applicable,0,2026-11-30
+LN20240039,Borrower_039 Pvt Ltd,Makarpura,Retail,Cash Credit,16.55,12.67,0,Regular,0.0,0.0,2027-03-17,Up to Date,Pending,95,2026-11-30
+LN20240040,Enterprise_040,Sayajigunj,MSME,Term Loan,44.84,31.92,7,SMA-0,0.06,0.06,2026-10-17,Pending,Not Applicable,0,2026-11-30
+LN20240041,Borrower_041 Pvt Ltd,Vadodara Main,MSME,Cash Credit,40.43,28.5,0,Regular,0.0,0.0,2026-12-18,Up to Date,Submitted,0,2026-11-30
+LN20240042,Enterprise_042,Makarpura,Retail,Cash Credit,56.98,55.64,72,SMA-2,1.15,2.26,2026-11-19,Pending,Pending,15,2026-11-30
+LN20240043,Borrower_043 Pvt Ltd,Makarpura,MSME,Overdraft,16.7,13.69,0,Regular,0.0,0.0,2026-10-22,Pending,Pending,15,2026-11-30
+LN20240044,Enterprise_044,Manjalpur,Corporate,Cash Credit,25.0,20.19,0,Regular,0.0,0.0,2027-01-08,Up to Date,Pending,95,2026-11-30
+LN20240045,Borrower_045 Pvt Ltd,Makarpura,MSME,Cash Credit,54.18,48.24,10,SMA-0,0.14,0.14,2027-03-10,Up to Date,Submitted,0,2026-11-30
+LN20240046,Enterprise_046,Makarpura,Retail,Term Loan,101.44,77.21,0,Regular,0.0,0.0,2026-12-21,Up to Date,Not Applicable,0,2026-11-30
+LN20240047,Borrower_047 Pvt Ltd,Makarpura,MSME,Overdraft,79.85,77.13,0,Regular,0.0,0.0,2026-11-26,Pending,Pending,95,2026-11-30
+LN20240048,Enterprise_048,Makarpura,Retail,Cash Credit,37.66,34.65,0,Regular,0.0,0.0,2027-02-10,Up to Date,Pending,15,2026-11-30
+LN20240049,Borrower_049 Pvt Ltd,Alkapuri,Retail,Term Loan,23.21,16.83,0,Regular,0.0,0.0,2027-02-17,Up to Date,Not Applicable,0,2026-11-30
+LN20240050,Enterprise_050,Alkapuri,MSME,Cash Credit,49.52,40.45,0,Regular,0.0,0.0,2027-03-31,Up to Date,Pending,35,2026-11-30
+LN20240051,Borrower_051 Pvt Ltd,Manjalpur,Corporate,Cash Credit,13.89,13.14,129,NPA,0.49,0.75,2027-04-02,Up to Date,Pending,15,2026-11-30
+LN20240052,Enterprise_052,Vadodara Main,Agriculture,Term Loan,17.54,16.92,73,SMA-2,0.36,0.7,2027-05-06,Up to Date,Not Applicable,0,2026-11-30
+LN20240053,Borrower_053 Pvt Ltd,Makarpura,Corporate,Term Loan,126.78,105.34,0,Regular,0.0,0.0,2026-11-08,Pending,Not Applicable,0,2026-11-30
+LN20240054,Enterprise_054,Vadodara Main,Agriculture,Term Loan,49.45,43.11,0,Regular,0.0,0.0,2027-04-21,Up to Date,Not Applicable,0,2026-11-30
+LN20240055,Borrower_055 Pvt Ltd,Vadodara Main,Retail,Term Loan,26.15,19.53,0,Regular,0.0,0.0,2026-11-30,Up to Date,Not Applicable,0,2026-11-30
+LN20240056,Enterprise_056,Manjalpur,Corporate,Working Capital,71.09,69.49,0,Regular,0.0,0.0,2026-11-03,Pending,Submitted,0,2026-11-30
+LN20240057,Borrower_057 Pvt Ltd,Makarpura,MSME,Term Loan,104.9,80.23,0,Regular,0.0,0.0,2026-12-22,Up to Date,Not Applicable,0,2026-11-30
+LN20240058,Enterprise_058,Makarpura,MSME,Cash Credit,24.07,23.2,0,Regular,0.0,0.0,2027-05-21,Up to Date,Pending,35,2026-11-30
+LN20240059,Borrower_059 Pvt Ltd,Sayajigunj,MSME,Overdraft,24.43,21.54,0,Regular,0.0,0.0,2027-01-25,Up to Date,Pending,15,2026-11-30
+LN20240060,Enterprise_060,Vadodara Main,MSME,Cash Credit,21.97,19.12,7,SMA-0,0.04,0.04,2026-11-26,Pending,Pending,95,2026-11-30
+LN20240061,Borrower_061 Pvt Ltd,Vadodara Main,MSME,Term Loan,79.71,67.24,0,Regular,0.0,0.0,2026-11-16,Pending,Not Applicable,0,2026-11-30
+LN20240062,Enterprise_062,Alkapuri,MSME,Cash Credit,80.37,61.45,0,Regular,0.0,0.0,2027-03-31,Up to Date,Pending,35,2026-11-30
+LN20240063,Borrower_063 Pvt Ltd,Sayajigunj,Agriculture,Cash Credit,114.11,85.52,0,Regular,0.0,0.0,2027-02-01,Up to Date,Submitted,0,2026-11-30
+LN20240064,Enterprise_064,Alkapuri,MSME,Working Capital,82.8,63.07,0,Regular,0.0,0.0,2026-11-20,Pending,Pending,95,2026-11-30
+LN20240065,Borrower_065 Pvt Ltd,Alkapuri,MSME,Overdraft,8.78,6.6,0,Regular,0.0,0.0,2027-01-20,Up to Date,Submitted,0,2026-11-30
+LN20240066,Enterprise_066,Alkapuri,Retail,Term Loan,44.61,40.96,146,NPA,1.72,2.54,2027-03-28,Up to Date,Not Applicable,0,2026-11-30
+LN20240067,Borrower_067 Pvt Ltd,Manjalpur,MSME,Term Loan,14.29,11.4,0,Regular,0.0,0.0,2027-02-23,Up to Date,Not Applicable,0,2026-11-30
+LN20240068,Enterprise_068,Manjalpur,Agriculture,Cash Credit,22.71,16.26,17,SMA-0,0.08,0.08,2026-12-27,Up to Date,Pending,65,2026-11-30
+LN20240069,Borrower_069 Pvt Ltd,Alkapuri,MSME,Cash Credit,40.61,39.45,0,Regular,0.0,0.0,2027-02-28,Up to Date,Pending,95,2026-11-30
+LN20240070,Enterprise_070,Sayajigunj,Corporate,Cash Credit,71.48,67.72,0,Regular,0.0,0.0,2027-01-20,Up to Date,Pending,35,2026-11-30
+LN20240071,Borrower_071 Pvt Ltd,Vadodara Main,Agriculture,Term Loan,16.48,15.82,0,Regular,0.0,0.0,2027-02-15,Up to Date,Not Applicable,0,2026-11-30
+LN20240072,Enterprise_072,Sayajigunj,MSME,Term Loan,4.87,4.77,0,Regular,0.0,0.0,2026-12-24,Up to Date,Not Applicable,0,2026-11-30
+LN20240073,Borrower_073 Pvt Ltd,Makarpura,MSME,Term Loan,40.96,30.67,10,SMA-0,0.09,0.09,2027-04-02,Up to Date,Not Applicable,0,2026-11-30
+LN20240074,Enterprise_074,Manjalpur,Agriculture,Cash Credit,332.35,269.52,59,SMA-1,4.57,9.96,2027-04-29,Up to Date,Pending,65,2026-11-30
+LN20240075,Borrower_075 Pvt Ltd,Vadodara Main,Retail,Working Capital,29.57,26.98,0,Regular,0.0,0.0,2026-10-28,Pending,Pending,95,2026-11-30
+LN20240076,Enterprise_076,Vadodara Main,Retail,Term Loan,36.56,32.72,0,Regular,0.0,0.0,2026-12-03,Up to Date,Not Applicable,0,2026-11-30
+LN20240077,Borrower_077 Pvt Ltd,Makarpura,Agriculture,Term Loan,159.81,118.75,0,Regular,0.0,0.0,2026-12-14,Up to Date,Not Applicable,0,2026-11-30
+LN20240078,Enterprise_078,Makarpura,MSME,Term Loan,58.03,53.88,40,SMA-1,0.62,1.7,2027-02-22,Up to Date,Not Applicable,0,2026-11-30
+LN20240079,Borrower_079 Pvt Ltd,Alkapuri,MSME,Term Loan,42.25,32.23,0,Regular,0.0,0.0,2027-04-21,Up to Date,Not Applicable,0,2026-11-30
+LN20240080,Enterprise_080,Manjalpur,MSME,Cash Credit,51.15,39.01,0,Regular,0.0,0.0,2026-10-20,Pending,Pending,65,2026-11-30
+LN20240081,Borrower_081 Pvt Ltd,Manjalpur,Agriculture,Cash Credit,43.46,36.96,0,Regular,0.0,0.0,2027-04-05,Up to Date,Pending,65,2026-11-30
+LN20240082,Enterprise_082,Sayajigunj,Retail,Overdraft,13.33,11.54,0,Regular,0.0,0.0,2026-11-11,Pending,Pending,95,2026-11-30
+LN20240083,Borrower_083 Pvt Ltd,Alkapuri,MSME,Cash Credit,11.23,9.69,0,Regular,0.0,0.0,2027-03-24,Up to Date,Pending,35,2026-11-30
+LN20240084,Enterprise_084,Alkapuri,MSME,Cash Credit,174.67,126.74,0,Regular,0.0,0.0,2027-03-13,Up to Date,Submitted,0,2026-11-30
+LN20240085,Borrower_085 Pvt Ltd,Alkapuri,MSME,Cash Credit,41.07,38.84,54,SMA-1,0.6,1.38,2026-10-23,Pending,Pending,95,2026-11-30
+LN20240086,Enterprise_086,Alkapuri,MSME,Cash Credit,38.25,29.62,0,Regular,0.0,0.0,2027-05-03,Up to Date,Submitted,0,2026-11-30
+LN20240087,Borrower_087 Pvt Ltd,Manjalpur,Retail,Overdraft,32.54,23.96,0,Regular,0.0,0.0,2026-12-04,Up to Date,Pending,95,2026-11-30
+LN20240088,Enterprise_088,Manjalpur,Retail,Term Loan,68.24,64.75,64,SMA-2,1.19,2.48,2026-12-21,Up to Date,Not Applicable,0,2026-11-30
+LN20240089,Borrower_089 Pvt Ltd,Alkapuri,Agriculture,Term Loan,304.0,294.15,0,Regular,0.0,0.0,2026-11-28,Pending,Not Applicable,0,2026-11-30
+LN20240090,Enterprise_090,Sayajigunj,Retail,Cash Credit,54.85,51.64,20,SMA-0,0.3,0.3,2027-02-17,Up to Date,Pending,35,2026-11-30
+LN20240091,Borrower_091 Pvt Ltd,Vadodara Main,MSME,Term Loan,21.31,19.75,0,Regular,0.0,0.0,2026-12-12,Up to Date,Not Applicable,0,2026-11-30
+LN20240092,Enterprise_092,Vadodara Main,Retail,Term Loan,31.36,27.71,0,Regular,0.0,0.0,2026-10-18,Pending,Not Applicable,0,2026-11-30
+LN20240093,Borrower_093 Pvt Ltd,Sayajigunj,Agriculture,Cash Credit,87.31,74.58,4,SMA-0,0.09,0.09,2027-01-09,Up to Date,Submitted,0,2026-11-30
+LN20240094,Enterprise_094,Alkapuri,Retail,Term Loan,21.41,15.51,0,Regular,0.0,0.0,2026-12-24,Up to Date,Not Applicable,0,2026-11-30
+LN20240095,Borrower_095 Pvt Ltd,Manjalpur,Agriculture,Cash Credit,72.49,59.03,0,Regular,0.0,0.0,2027-02-22,Up to Date,Pending,35,2026-11-30
+LN20240096,Enterprise_096,Vadodara Main,Retail,Term Loan,4.88,3.93,0,Regular,0.0,0.0,2027-05-18,Up to Date,Not Applicable,0,2026-11-30
+LN20240097,Borrower_097 Pvt Ltd,Makarpura,Retail,Term Loan,28.9,22.33,0,Regular,0.0,0.0,2027-04-05,Up to Date,Not Applicable,0,2026-11-30
+LN20240098,Enterprise_098,Makarpura,MSME,Cash Credit,59.92,54.08,0,Regular,0.0,0.0,2026-10-17,Pending,Pending,35,2026-11-30
+LN20240099,Borrower_099 Pvt Ltd,Sayajigunj,MSME,Cash Credit,103.41,86.74,0,Regular,0.0,0.0,2027-01-25,Up to Date,Pending,35,2026-11-30
+LN20240100,Enterprise_100,Alkapuri,MSME,Term Loan,17.51,12.65,82,SMA-2,0.3,0.55,2027-05-12,Up to Date,Not Applicable,0,2026-11-30
+LN20240101,Borrower_101 Pvt Ltd,Vadodara Main,MSME,Term Loan,9.8,7.46,0,Regular,0.0,0.0,2026-11-19,Pending,Not Applicable,0,2026-11-30
+LN20240102,Enterprise_102,Alkapuri,Retail,Overdraft,28.15,25.09,0,Regular,0.0,0.0,2027-01-21,Up to Date,Submitted,0,2026-11-30
+LN20240103,Borrower_103 Pvt Ltd,Vadodara Main,MSME,Term Loan,13.5,9.74,0,Regular,0.0,0.0,2027-05-18,Up to Date,Not Applicable,0,2026-11-30
+LN20240104,Enterprise_104,Sayajigunj,Retail,Cash Credit,30.95,29.04,0,Regular,0.0,0.0,2026-11-14,Pending,Pending,15,2026-11-30
+LN20240105,Borrower_105 Pvt Ltd,Sayajigunj,Corporate,Cash Credit,34.93,29.29,0,Regular,0.0,0.0,2027-02-08,Up to Date,Submitted,0,2026-11-30
+LN20240106,Enterprise_106,Makarpura,MSME,Term Loan,11.44,9.55,67,SMA-2,0.18,0.37,2026-10-23,Pending,Not Applicable,0,2026-11-30
+LN20240107,Borrower_107 Pvt Ltd,Alkapuri,MSME,Cash Credit,69.61,60.27,0,Regular,0.0,0.0,2027-03-14,Up to Date,Pending,35,2026-11-30
+LN20240108,Enterprise_108,Makarpura,Agriculture,Term Loan,30.73,28.61,0,Regular,0.0,0.0,2026-11-28,Pending,Not Applicable,0,2026-11-30
+LN20240109,Borrower_109 Pvt Ltd,Alkapuri,MSME,Working Capital,88.02,70.19,0,Regular,0.0,0.0,2027-04-19,Up to Date,Pending,95,2026-11-30
+LN20240110,Enterprise_110,Makarpura,MSME,Term Loan,7.32,6.51,0,Regular,0.0,0.0,2026-11-20,Pending,Not Applicable,0,2026-11-30
+LN20240111,Borrower_111 Pvt Ltd,Manjalpur,MSME,Cash Credit,14.79,12.7,0,Regular,0.0,0.0,2027-04-30,Up to Date,Submitted,0,2026-11-30
+LN20240112,Enterprise_112,Manjalpur,MSME,Term Loan,54.51,42.23,0,Regular,0.0,0.0,2026-12-31,Up to Date,Not Applicable,0,2026-11-30
+LN20240113,Borrower_113 Pvt Ltd,Manjalpur,Corporate,Term Loan,17.82,16.86,22,SMA-0,0.11,0.11,2027-05-24,Up to Date,Not Applicable,0,2026-11-30
+LN20240114,Enterprise_114,Manjalpur,Agriculture,Term Loan,30.55,28.21,0,Regular,0.0,0.0,2026-11-15,Pending,Not Applicable,0,2026-11-30
+LN20240115,Borrower_115 Pvt Ltd,Vadodara Main,Retail,Working Capital,35.16,31.09,0,Regular,0.0,0.0,2026-12-01,Up to Date,Pending,15,2026-11-30
+LN20240116,Enterprise_116,Manjalpur,Agriculture,Cash Credit,40.18,37.7,0,Regular,0.0,0.0,2026-12-09,Up to Date,Pending,15,2026-11-30
+LN20240117,Borrower_117 Pvt Ltd,Sayajigunj,Agriculture,Working Capital,19.75,18.62,0,Regular,0.0,0.0,2027-05-11,Up to Date,Submitted,0,2026-11-30
+LN20240118,Enterprise_118,Sayajigunj,MSME,Working Capital,39.88,35.83,0,Regular,0.0,0.0,2027-01-29,Up to Date,Submitted,0,2026-11-30
+LN20240119,Borrower_119 Pvt Ltd,Vadodara Main,Agriculture,Cash Credit,18.06,16.87,0,Regular,0.0,0.0,2027-04-23,Up to Date,Submitted,0,2026-11-30
+LN20240120,Enterprise_120,Manjalpur,Retail,Cash Credit,62.32,55.79,0,Regular,0.0,0.0,2027-03-22,Up to Date,Pending,35,2026-11-30
+LN20240121,Borrower_121 Pvt Ltd,Manjalpur,Agriculture,Cash Credit,31.86,28.37,0,Regular,0.0,0.0,2027-02-13,Up to Date,Pending,15,2026-11-30
+LN20240122,Enterprise_122,Manjalpur,Agriculture,Cash Credit,40.08,35.0,0,Regular,0.0,0.0,2026-12-09,Up to Date,Pending,35,2026-11-30
+LN20240123,Borrower_123 Pvt Ltd,Makarpura,MSME,Cash Credit,312.18,284.32,0,Regular,0.0,0.0,2027-03-08,Up to Date,Pending,65,2026-11-30
+LN20240124,Enterprise_124,Alkapuri,MSME,Term Loan,13.71,10.21,1,SMA-0,0.0,0.0,2026-10-27,Pending,Not Applicable,0,2026-11-30
+LN20240125,Borrower_125 Pvt Ltd,Makarpura,MSME,Cash Credit,114.37,108.27,12,SMA-0,0.37,0.37,2027-03-09,Up to Date,Pending,35,2026-11-30
+LN20240126,Enterprise_126,Alkapuri,MSME,Cash Credit,3.67,3.46,0,Regular,0.0,0.0,2027-03-08,Up to Date,Submitted,0,2026-11-30
+LN20240127,Borrower_127 Pvt Ltd,Manjalpur,Agriculture,Overdraft,6.0,4.25,24,SMA-0,0.03,0.03,2027-03-04,Up to Date,Pending,35,2026-11-30
+LN20240128,Enterprise_128,Manjalpur,Agriculture,Cash Credit,12.24,11.4,0,Regular,0.0,0.0,2027-02-28,Up to Date,Submitted,0,2026-11-30
+LN20240129,Borrower_129 Pvt Ltd,Makarpura,MSME,Overdraft,12.92,9.51,0,Regular,0.0,0.0,2027-05-15,Up to Date,Submitted,0,2026-11-30
+LN20240130,Enterprise_130,Makarpura,Retail,Cash Credit,41.77,33.16,0,Regular,0.0,0.0,2026-10-18,Pending,Submitted,0,2026-11-30
+LN20240131,Borrower_131 Pvt Ltd,Alkapuri,MSME,Cash Credit,44.95,40.82,0,Regular,0.0,0.0,2027-03-08,Up to Date,Submitted,0,2026-11-30
+LN20240132,Enterprise_132,Sayajigunj,MSME,Term Loan,28.28,21.07,0,Regular,0.0,0.0,2026-11-14,Pending,Not Applicable,0,2026-11-30
+LN20240133,Borrower_133 Pvt Ltd,Alkapuri,MSME,Term Loan,30.93,28.73,43,SMA-1,0.36,0.93,2026-11-07,Pending,Not Applicable,0,2026-11-30
+LN20240134,Enterprise_134,Makarpura,MSME,Overdraft,55.02,51.33,0,Regular,0.0,0.0,2027-01-15,Up to Date,Submitted,0,2026-11-30
+LN20240135,Borrower_135 Pvt Ltd,Makarpura,Corporate,Term Loan,71.33,60.07,0,Regular,0.0,0.0,2027-02-07,Up to Date,Not Applicable,0,2026-11-30
+LN20240136,Enterprise_136,Vadodara Main,MSME,Overdraft,11.37,7.98,0,Regular,0.0,0.0,2027-01-27,Up to Date,Pending,35,2026-11-30
+LN20240137,Borrower_137 Pvt Ltd,Makarpura,Retail,Cash Credit,25.83,20.16,40,SMA-1,0.23,0.63,2027-02-10,Up to Date,Submitted,0,2026-11-30
+LN20240138,Enterprise_138,Vadodara Main,Retail,Cash Credit,33.11,28.9,0,Regular,0.0,0.0,2026-10-20,Pending,Submitted,0,2026-11-30
+LN20240139,Borrower_139 Pvt Ltd,Sayajigunj,MSME,Overdraft,53.07,51.73,0,Regular,0.0,0.0,2027-05-15,Up to Date,Submitted,0,2026-11-30
+LN20240140,Enterprise_140,Alkapuri,Corporate,Overdraft,18.22,15.98,0,Regular,0.0,0.0,2027-01-27,Up to Date,Submitted,0,2026-11-30
+LN20240141,Borrower_141 Pvt Ltd,Alkapuri,Corporate,Working Capital,32.57,25.17,0,Regular,0.0,0.0,2027-01-31,Up to Date,Pending,15,2026-11-30
+LN20240142,Enterprise_142,Vadodara Main,MSME,Term Loan,36.05,31.63,137,NPA,1.25,1.88,2026-12-19,Up to Date,Not Applicable,0,2026-11-30
+LN20240143,Borrower_143 Pvt Ltd,Alkapuri,Retail,Cash Credit,19.3,16.43,87,SMA-2,0.41,0.74,2027-02-13,Up to Date,Pending,15,2026-11-30
+LN20240144,Enterprise_144,Makarpura,MSME,Overdraft,18.92,17.38,0,Regular,0.0,0.0,2026-11-14,Pending,Submitted,0,2026-11-30
+LN20240145,Borrower_145 Pvt Ltd,Manjalpur,MSME,Cash Credit,38.21,27.89,73,SMA-2,0.59,1.15,2027-03-13,Up to Date,Pending,95,2026-11-30
+LN20240146,Enterprise_146,Vadodara Main,MSME,Working Capital,31.45,28.72,0,Regular,0.0,0.0,2027-01-07,Up to Date,Submitted,0,2026-11-30
+LN20240147,Borrower_147 Pvt Ltd,Alkapuri,Retail,Overdraft,53.76,45.78,23,SMA-0,0.3,0.3,2027-05-01,Up to Date,Submitted,0,2026-11-30
+LN20240148,Enterprise_148,Vadodara Main,Retail,Term Loan,14.35,13.91,0,Regular,0.0,0.0,2027-03-14,Up to Date,Not Applicable,0,2026-11-30
+LN20240149,Borrower_149 Pvt Ltd,Vadodara Main,MSME,Overdraft,26.08,20.75,0,Regular,0.0,0.0,2027-05-13,Up to Date,Submitted,0,2026-11-30
+LN20240150,Enterprise_150,Manjalpur,MSME,Overdraft,28.91,25.36,0,Regular,0.0,0.0,2027-05-03,Up to Date,Pending,95,2026-11-30
+LN20240151,Borrower_151 Pvt Ltd,Makarpura,Corporate,Cash Credit,70.17,67.43,0,Regular,0.0,0.0,2026-11-16,Pending,Submitted,0,2026-11-30
+LN20240152,Enterprise_152,Vadodara Main,MSME,Working Capital,15.8,11.51,0,Regular,0.0,0.0,2027-03-25,Up to Date,Pending,15,2026-11-30
+LN20240153,Borrower_153 Pvt Ltd,Alkapuri,MSME,Term Loan,42.89,41.28,0,Regular,0.0,0.0,2026-10-31,Pending,Not Applicable,0,2026-11-30
+LN20240154,Enterprise_154,Sayajigunj,Retail,Overdraft,43.55,38.87,0,Regular,0.0,0.0,2027-05-07,Up to Date,Pending,35,2026-11-30
+LN20240155,Borrower_155 Pvt Ltd,Vadodara Main,Corporate,Cash Credit,142.39,102.38,0,Regular,0.0,0.0,2026-11-22,Pending,Submitted,0,2026-11-30
+LN20240156,Enterprise_156,Vadodara Main,MSME,Overdraft,14.92,11.7,0,Regular,0.0,0.0,2027-03-06,Up to Date,Pending,35,2026-11-30
+LN20240157,Borrower_157 Pvt Ltd,Manjalpur,Retail,Cash Credit,20.09,18.05,0,Regular,0.0,0.0,2026-11-20,Pending,Pending,15,2026-11-30
+LN20240158,Enterprise_158,Makarpura,Agriculture,Cash Credit,15.84,11.39,82,SMA-2,0.27,0.5,2027-05-28,Up to Date,Submitted,0,2026-11-30
+LN20240159,Borrower_159 Pvt Ltd,Sayajigunj,MSME,Working Capital,8.49,7.33,0,Regular,0.0,0.0,2027-03-15,Up to Date,Pending,95,2026-11-30
+LN20240160,Enterprise_160,Alkapuri,Retail,Cash Credit,157.46,125.47,0,Regular,0.0,0.0,2027-02-06,Up to Date,Pending,35,2026-11-30
+LN20240161,Borrower_161 Pvt Ltd,Sayajigunj,MSME,Cash Credit,12.23,10.69,0,Regular,0.0,0.0,2026-12-20,Up to Date,Pending,35,2026-11-30
+LN20240162,Enterprise_162,Alkapuri,Retail,Working Capital,17.56,12.52,22,SMA-0,0.08,0.08,2027-01-28,Up to Date,Submitted,0,2026-11-30
+LN20240163,Borrower_163 Pvt Ltd,Makarpura,Retail,Working Capital,107.51,101.49,0,Regular,0.0,0.0,2027-01-08,Up to Date,Pending,95,2026-11-30
+LN20240164,Enterprise_164,Alkapuri,Retail,Term Loan,7.92,7.7,0,Regular,0.0,0.0,2026-10-17,Pending,Not Applicable,0,2026-11-30
+LN20240165,Borrower_165 Pvt Ltd,Manjalpur,MSME,Term Loan,66.82,64.9,21,SMA-0,0.39,0.39,2027-05-22,Up to Date,Not Applicable,0,2026-11-30
+LN20240166,Enterprise_166,Manjalpur,Agriculture,Term Loan,10.57,9.62,52,SMA-1,0.14,0.33,2027-05-04,Up to Date,Not Applicable,0,2026-11-30
+LN20240167,Borrower_167 Pvt Ltd,Manjalpur,MSME,Cash Credit,101.38,74.66,0,Regular,0.0,0.0,2027-04-26,Up to Date,Submitted,0,2026-11-30
+LN20240168,Enterprise_168,Manjalpur,MSME,Cash Credit,5.56,5.07,0,Regular,0.0,0.0,2026-12-29,Up to Date,Submitted,0,2026-11-30
+LN20240169,Borrower_169 Pvt Ltd,Sayajigunj,MSME,Term Loan,7.92,5.6,0,Regular,0.0,0.0,2026-12-21,Up to Date,Not Applicable,0,2026-11-30
+LN20240170,Enterprise_170,Makarpura,Retail,Overdraft,22.11,15.61,28,SMA-0,0.13,0.13,2027-04-13,Up to Date,Pending,35,2026-11-30
+LN20240171,Borrower_171 Pvt Ltd,Alkapuri,Retail,Overdraft,80.25,63.45,0,Regular,0.0,0.0,2027-04-23,Up to Date,Pending,15,2026-11-30
+LN20240172,Enterprise_172,Alkapuri,MSME,Overdraft,34.23,28.64,0,Regular,0.0,0.0,2027-03-15,Up to Date,Pending,35,2026-11-30
+LN20240173,Borrower_173 Pvt Ltd,Manjalpur,Retail,Cash Credit,26.41,24.18,39,SMA-1,0.27,0.75,2027-03-18,Up to Date,Submitted,0,2026-11-30
+LN20240174,Enterprise_174,Manjalpur,MSME,Term Loan,110.31,98.32,0,Regular,0.0,0.0,2027-04-29,Up to Date,Not Applicable,0,2026-11-30
+LN20240175,Borrower_175 Pvt Ltd,Vadodara Main,Retail,Cash Credit,219.44,181.01,0,Regular,0.0,0.0,2027-05-13,Up to Date,Pending,65,2026-11-30
+LN20240176,Enterprise_176,Makarpura,MSME,Term Loan,62.21,48.31,0,Regular,0.0,0.0,2026-12-09,Up to Date,Not Applicable,0,2026-11-30
+LN20240177,Borrower_177 Pvt Ltd,Sayajigunj,Retail,Term Loan,20.69,20.26,0,Regular,0.0,0.0,2026-10-21,Pending,Not Applicable,0,2026-11-30
+LN20240178,Enterprise_178,Alkapuri,MSME,Overdraft,24.62,20.17,0,Regular,0.0,0.0,2027-03-27,Up to Date,Pending,15,2026-11-30
+LN20240179,Borrower_179 Pvt Ltd,Vadodara Main,Corporate,Cash Credit,11.76,9.72,0,Regular,0.0,0.0,2027-03-14,Up to Date,Pending,95,2026-11-30
+LN20240180,Enterprise_180,Vadodara Main,MSME,Cash Credit,38.28,28.55,0,Regular,0.0,0.0,2027-04-04,Up to Date,Submitted,0,2026-11-30
+LN20240181,Borrower_181 Pvt Ltd,Alkapuri,MSME,Cash Credit,8.79,8.11,0,Regular,0.0,0.0,2027-03-07,Up to Date,Pending,95,2026-11-30
+LN20240182,Enterprise_182,Sayajigunj,MSME,Overdraft,56.17,50.23,116,NPA,1.68,2.68,2027-01-09,Up to Date,Submitted,0,2026-11-30
+LN20240183,Borrower_183 Pvt Ltd,Vadodara Main,Corporate,Term Loan,193.23,147.21,0,Regular,0.0,0.0,2026-12-14,Up to Date,Not Applicable,0,2026-11-30
+LN20240184,Enterprise_184,Vadodara Main,Agriculture,Cash Credit,64.66,46.75,69,SMA-2,0.93,1.87,2027-01-24,Up to Date,Submitted,0,2026-11-30
+LN20240185,Borrower_185 Pvt Ltd,Makarpura,MSME,Cash Credit,23.57,20.99,0,Regular,0.0,0.0,2026-10-27,Pending,Submitted,0,2026-11-30
+LN20240186,Enterprise_186,Sayajigunj,Retail,Term Loan,54.98,48.56,15,SMA-0,0.21,0.21,2026-12-03,Up to Date,Not Applicable,0,2026-11-30
+LN20240187,Borrower_187 Pvt Ltd,Vadodara Main,Agriculture,Cash Credit,139.3,108.17,10,SMA-0,0.31,0.31,2026-11-26,Pending,Pending,35,2026-11-30
+LN20240188,Enterprise_188,Sayajigunj,Retail,Overdraft,133.5,128.99,0,Regular,0.0,0.0,2027-03-30,Up to Date,Pending,35,2026-11-30
+LN20240189,Borrower_189 Pvt Ltd,Alkapuri,Retail,Term Loan,14.97,11.11,0,Regular,0.0,0.0,2027-01-05,Up to Date,Not Applicable,0,2026-11-30
+LN20240190,Enterprise_190,Manjalpur,MSME,Cash Credit,54.2,44.5,24,SMA-0,0.31,0.31,2027-04-06,Up to Date,Pending,65,2026-11-30
+LN20240191,Borrower_191 Pvt Ltd,Vadodara Main,MSME,Cash Credit,30.72,29.62,0,Regular,0.0,0.0,2026-11-19,Pending,Submitted,0,2026-11-30
+LN20240192,Enterprise_192,Makarpura,Agriculture,Working Capital,69.74,57.01,0,Regular,0.0,0.0,2027-03-22,Up to Date,Pending,65,2026-11-30
+LN20240193,Borrower_193 Pvt Ltd,Alkapuri,Corporate,Cash Credit,48.68,42.78,0,Regular,0.0,0.0,2027-05-19,Up to Date,Pending,95,2026-11-30
+LN20240194,Enterprise_194,Sayajigunj,Retail,Cash Credit,4.68,3.8,26,SMA-0,0.03,0.03,2027-03-22,Up to Date,Pending,15,2026-11-30
+LN20240195,Borrower_195 Pvt Ltd,Alkapuri,MSME,Overdraft,26.14,20.31,0,Regular,0.0,0.0,2027-05-09,Up to Date,Submitted,0,2026-11-30
+LN20240196,Enterprise_196,Vadodara Main,MSME,Working Capital,41.59,40.57,25,SMA-0,0.29,0.29,2027-02-26,Up to Date,Pending,95,2026-11-30
+LN20240197,Borrower_197 Pvt Ltd,Sayajigunj,Retail,Working Capital,10.38,8.46,0,Regular,0.0,0.0,2026-12-21,Up to Date,Submitted,0,2026-11-30
+LN20240198,Enterprise_198,Manjalpur,Agriculture,Overdraft,57.57,54.71,29,SMA-0,0.46,0.46,2027-01-03,Up to Date,Submitted,0,2026-11-30
+LN20240199,Borrower_199 Pvt Ltd,Alkapuri,Agriculture,Cash Credit,9.62,7.35,0,Regular,0.0,0.0,2026-10-22,Pending,Submitted,0,2026-11-30
+LN20240200,Enterprise_200,Vadodara Main,Agriculture,Cash Credit,17.83,13.54,0,Regular,0.0,0.0,2027-04-13,Up to Date,Pending,95,2026-11-30
+LN20240201,Borrower_201 Pvt Ltd,Makarpura,Retail,Overdraft,109.87,77.87,0,Regular,0.0,0.0,2026-10-29,Pending,Submitted,0,2026-11-30
+LN20240202,Enterprise_202,Sayajigunj,MSME,Term Loan,16.57,14.62,0,Regular,0.0,0.0,2026-12-27,Up to Date,Not Applicable,0,2026-11-30
+LN20240203,Borrower_203 Pvt Ltd,Alkapuri,MSME,Term Loan,57.23,45.97,0,Regular,0.0,0.0,2027-03-07,Up to Date,Not Applicable,0,2026-11-30
+LN20240204,Enterprise_204,Alkapuri,Agriculture,Working Capital,7.92,7.46,0,Regular,0.0,0.0,2027-03-13,Up to Date,Pending,15,2026-11-30
+LN20240205,Borrower_205 Pvt Ltd,Manjalpur,Retail,Cash Credit,206.08,171.56,0,Regular,0.0,0.0,2027-03-27,Up to Date,Pending,65,2026-11-30
+LN20240206,Enterprise_206,Manjalpur,MSME,Term Loan,27.12,26.34,0,Regular,0.0,0.0,2026-12-20,Up to Date,Not Applicable,0,2026-11-30
+LN20240207,Borrower_207 Pvt Ltd,Makarpura,MSME,Cash Credit,38.09,28.64,0,Regular,0.0,0.0,2027-01-14,Up to Date,Pending,65,2026-11-30
+LN20240208,Enterprise_208,Makarpura,Retail,Term Loan,40.9,38.58,0,Regular,0.0,0.0,2027-02-22,Up to Date,Not Applicable,0,2026-11-30
+LN20240209,Borrower_209 Pvt Ltd,Vadodara Main,MSME,Cash Credit,58.89,54.03,0,Regular,0.0,0.0,2027-03-27,Up to Date,Submitted,0,2026-11-30
+LN20240210,Enterprise_210,Vadodara Main,MSME,Cash Credit,9.65,8.84,0,Regular,0.0,0.0,2027-05-13,Up to Date,Submitted,0,2026-11-30
+LN20240211,Borrower_211 Pvt Ltd,Makarpura,Retail,Cash Credit,34.97,32.75,0,Regular,0.0,0.0,2027-05-09,Up to Date,Submitted,0,2026-11-30
+LN20240212,Enterprise_212,Makarpura,Retail,Term Loan,20.06,18.32,0,Regular,0.0,0.0,2026-11-04,Pending,Not Applicable,0,2026-11-30
+LN20240213,Borrower_213 Pvt Ltd,Sayajigunj,Retail,Term Loan,8.36,7.32,0,Regular,0.0,0.0,2027-05-13,Up to Date,Not Applicable,0,2026-11-30
+LN20240214,Enterprise_214,Manjalpur,MSME,Term Loan,81.3,59.9,0,Regular,0.0,0.0,2026-10-25,Pending,Not Applicable,0,2026-11-30
+LN20240215,Borrower_215 Pvt Ltd,Vadodara Main,Retail,Working Capital,26.05,18.47,0,Regular,0.0,0.0,2026-11-09,Pending,Submitted,0,2026-11-30
+LN20240216,Enterprise_216,Manjalpur,MSME,Cash Credit,43.18,41.36,0,Regular,0.0,0.0,2027-04-27,Up to Date,Submitted,0,2026-11-30
+LN20240217,Borrower_217 Pvt Ltd,Manjalpur,MSME,Cash Credit,40.93,35.72,10,SMA-0,0.1,0.1,2026-11-09,Pending,Pending,35,2026-11-30
+LN20240218,Enterprise_218,Makarpura,Retail,Overdraft,26.44,24.4,0,Regular,0.0,0.0,2026-12-08,Up to Date,Pending,15,2026-11-30
+LN20240219,Borrower_219 Pvt Ltd,Sayajigunj,Retail,Cash Credit,188.28,157.18,0,Regular,0.0,0.0,2026-11-17,Pending,Pending,15,2026-11-30
+LN20240220,Enterprise_220,Alkapuri,Agriculture,Working Capital,33.75,24.73,0,Regular,0.0,0.0,2027-03-28,Up to Date,Submitted,0,2026-11-30
+LN20240221,Borrower_221 Pvt Ltd,Sayajigunj,Retail,Cash Credit,9.35,6.87,0,Regular,0.0,0.0,2027-01-18,Up to Date,Submitted,0,2026-11-30
+LN20240222,Enterprise_222,Sayajigunj,Retail,Working Capital,25.0,22.3,0,Regular,0.0,0.0,2026-10-29,Pending,Pending,65,2026-11-30
+LN20240223,Borrower_223 Pvt Ltd,Manjalpur,MSME,Cash Credit,53.73,44.08,0,Regular,0.0,0.0,2026-12-19,Up to Date,Pending,35,2026-11-30
+LN20240224,Enterprise_224,Sayajigunj,MSME,Overdraft,55.25,41.78,0,Regular,0.0,0.0,2027-02-02,Up to Date,Pending,35,2026-11-30
+LN20240225,Borrower_225 Pvt Ltd,Vadodara Main,MSME,Term Loan,13.93,11.67,0,Regular,0.0,0.0,2027-01-03,Up to Date,Not Applicable,0,2026-11-30
+LN20240226,Enterprise_226,Manjalpur,MSME,Working Capital,77.42,55.59,0,Regular,0.0,0.0,2026-12-08,Up to Date,Pending,15,2026-11-30
+LN20240227,Borrower_227 Pvt Ltd,Vadodara Main,Corporate,Cash Credit,7.85,6.77,0,Regular,0.0,0.0,2027-02-17,Up to Date,Submitted,0,2026-11-30
+LN20240228,Enterprise_228,Alkapuri,MSME,Term Loan,92.91,72.03,8,SMA-0,0.17,0.17,2027-04-13,Up to Date,Not Applicable,0,2026-11-30
+LN20240229,Borrower_229 Pvt Ltd,Manjalpur,Agriculture,Working Capital,11.44,10.56,0,Regular,0.0,0.0,2027-02-23,Up to Date,Submitted,0,2026-11-30
+LN20240230,Enterprise_230,Alkapuri,Retail,Term Loan,28.99,22.81,84,SMA-2,0.55,1.01,2027-04-02,Up to Date,Not Applicable,0,2026-11-30
+LN20240231,Borrower_231 Pvt Ltd,Manjalpur,Agriculture,Term Loan,86.84,71.86,0,Regular,0.0,0.0,2027-02-26,Up to Date,Not Applicable,0,2026-11-30
+LN20240232,Enterprise_232,Makarpura,Retail,Term Loan,38.9,27.36,0,Regular,0.0,0.0,2026-11-09,Pending,Not Applicable,0,2026-11-30
+LN20240233,Borrower_233 Pvt Ltd,Sayajigunj,Retail,Term Loan,70.34,50.66,0,Regular,0.0,0.0,2027-03-05,Up to Date,Not Applicable,0,2026-11-30
+LN20240234,Enterprise_234,Makarpura,Retail,Term Loan,59.45,48.15,0,Regular,0.0,0.0,2027-02-09,Up to Date,Not Applicable,0,2026-11-30
+LN20240235,Borrower_235 Pvt Ltd,Alkapuri,MSME,Term Loan,104.84,87.48,46,SMA-1,1.16,2.91,2027-02-28,Up to Date,Not Applicable,0,2026-11-30
+LN20240236,Enterprise_236,Sayajigunj,Retail,Working Capital,86.66,75.22,0,Regular,0.0,0.0,2027-03-13,Up to Date,Submitted,0,2026-11-30
+LN20240237,Borrower_237 Pvt Ltd,Manjalpur,MSME,Cash Credit,23.89,18.67,47,SMA-1,0.25,0.62,2027-04-29,Up to Date,Pending,65,2026-11-30
+LN20240238,Enterprise_238,Sayajigunj,MSME,Cash Credit,60.16,53.82,0,Regular,0.0,0.0,2026-11-09,Pending,Pending,15,2026-11-30
+LN20240239,Borrower_239 Pvt Ltd,Vadodara Main,Retail,Working Capital,9.6,9.03,56,SMA-1,0.15,0.33,2027-01-02,Up to Date,Submitted,0,2026-11-30
+LN20240240,Enterprise_240,Sayajigunj,MSME,Overdraft,33.44,30.71,0,Regular,0.0,0.0,2026-12-22,Up to Date,Submitted,0,2026-11-30
+LN20240241,Borrower_241 Pvt Ltd,Vadodara Main,Corporate,Term Loan,70.44,50.09,0,Regular,0.0,0.0,2027-04-06,Up to Date,Not Applicable,0,2026-11-30
+LN20240242,Enterprise_242,Sayajigunj,Corporate,Term Loan,39.37,32.86,0,Regular,0.0,0.0,2027-04-21,Up to Date,Not Applicable,0,2026-11-30
+LN20240243,Borrower_243 Pvt Ltd,Vadodara Main,Corporate,Cash Credit,51.35,37.45,0,Regular,0.0,0.0,2026-10-27,Pending,Pending,15,2026-11-30
+LN20240244,Enterprise_244,Alkapuri,MSME,Cash Credit,29.31,22.5,0,Regular,0.0,0.0,2026-11-16,Pending,Pending,65,2026-11-30
+LN20240245,Borrower_245 Pvt Ltd,Makarpura,MSME,Term Loan,91.73,89.55,0,Regular,0.0,0.0,2027-02-20,Up to Date,Not Applicable,0,2026-11-30
+LN20240246,Enterprise_246,Manjalpur,Corporate,Cash Credit,32.81,24.28,27,SMA-0,0.19,0.19,2027-01-19,Up to Date,Pending,35,2026-11-30
+LN20240247,Borrower_247 Pvt Ltd,Sayajigunj,MSME,Term Loan,23.66,19.87,0,Regular,0.0,0.0,2027-01-15,Up to Date,Not Applicable,0,2026-11-30
+LN20240248,Enterprise_248,Makarpura,Corporate,Cash Credit,74.64,65.17,0,Regular,0.0,0.0,2027-03-05,Up to Date,Submitted,0,2026-11-30
+LN20240249,Borrower_249 Pvt Ltd,Manjalpur,Corporate,Working Capital,10.64,9.54,0,Regular,0.0,0.0,2026-11-15,Pending,Pending,65,2026-11-30
+LN20240250,Enterprise_250,Manjalpur,Agriculture,Working Capital,53.79,46.08,0,Regular,0.0,0.0,2027-01-01,Up to Date,Submitted,0,2026-11-30
